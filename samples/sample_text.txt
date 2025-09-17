@@ -1,0 +1,32 @@
+Sample Plain Text Document
+
+This is a demonstration of converting plain text to EPUB format.
+
+The converter automatically detects that this is plain text (not markdown) and formats it appropriately.
+
+Multiple Paragraphs
+
+Each paragraph is separated by a blank line. The converter will preserve this structure and format it properly in the EPUB output.
+
+The resulting EPUB will have:
+- Proper paragraph formatting
+- Professional typography
+- Clean, readable layout
+
+Special Characters and Unicode
+
+The converter handles unicode characters properly: café, naïve, résumé, 中文, العربية, русский.
+
+Long Lines
+
+This is a very long line that demonstrates how the converter handles text wrapping and line breaks in the final EPUB output. The text will be formatted properly regardless of the original line length in the source file.
+
+Conclusion
+
+Plain text conversion is perfect for:
+- Novels and stories
+- Academic papers
+- Documentation
+- Any text-heavy content
+
+The converter will make your plain text look professional and readable in EPUB format.
